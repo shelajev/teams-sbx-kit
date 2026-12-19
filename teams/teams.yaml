@@ -1,0 +1,23 @@
+# syntax=docker/sandbox-kit:3
+schemaVersion: "3"
+kind: mixin
+displayName: Microsoft Teams catch-up
+description: Review one Teams conversation and draft a private list of decisions and follow-ups.
+licenses: [Apache-2.0]
+version: "0.1.0"
+requires:
+  - chromium
+  - microsoft-signin
+capabilities:
+  - type: com.docker.sandbox/network-policy@1
+    config:
+      runtime:
+        allow:
+          - teams.microsoft.com:443
+          - teams.cloud.microsoft:443
+          - teams.live.com:443
+          - teams.public.onecdn.static.microsoft:443
+          - tflteams.public.onecdn.static.microsoft:443
+  - type: com.docker.sandbox/agent-context@1
+    config:
+      contentFile: ./context.md

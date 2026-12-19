@@ -2,7 +2,7 @@
 schemaVersion: "3"
 kind: mixin
 displayName: Microsoft Teams catch-up
-description: Review one Teams conversation and draft a private list of decisions and follow-ups.
+description: Find recent messages across Teams chats and channels, summarize decisions and draft follow-ups.
 licenses: [Apache-2.0]
 version: "0.1.0"
 requires:

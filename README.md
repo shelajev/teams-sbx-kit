@@ -1,6 +1,6 @@
-# Catch up on Microsoft Teams
+# Microsoft Teams in Docker Sandboxes
 
-Find the latest messages in your personal Teams chats, pull out decisions and draft replies with your agent. The agent can work with the same Chromium window you use to sign in.
+Use Microsoft Teams in sandbox Chromium with a separate browser profile and Microsoft sign-in.
 
 ## Quickstart
 
@@ -11,12 +11,10 @@ sbx run codex --name teams-personal --display \
   --kit docker.io/olegselajev241/sbx-chromium-display:2.2.5 \
   --kit-arg automation=agent \
   --kit docker.io/olegselajev241/sbx-microsoft-signin:0.1.0 \
-  --kit docker.io/olegselajev241/sbx-teams:0.1.0
+  --kit docker.io/olegselajev241/sbx-teams:0.1.1
 ```
 
-Open https://teams.live.com/ in sandbox Chromium and sign in yourself. Try this in the terminal.
-
-> What changed in my recent Teams chats? List decisions and follow-ups with the sender and time. Keep any draft replies here.
+Open https://teams.live.com/ in sandbox Chromium and sign in yourself.
 
 Opening a conversation can mark it read. Use a session you trust the agent and kits to access. The [Teams manifest](teams/teams.yaml) lists the network destinations. See the [marketplace](https://shelajev.github.io/sbx-browser-kits/marketplace.html) for manual and detachable browsing.
 

@@ -2,7 +2,8 @@
 schemaVersion: "3"
 kind: mixin
 displayName: Microsoft Teams catch-up
-description: Find recent messages across Teams chats and channels, summarize decisions and draft follow-ups.
+description: Catch up on personal Teams chats, summarize decisions and draft replies in the terminal.
+sourceUrl: https://github.com/shelajev/teams-sbx-kit
 licenses: [Apache-2.0]
 version: "0.1.0"
 requires:

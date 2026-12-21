@@ -2,7 +2,7 @@ schemaVersion: "1"
 name: teams-ms
 agent: codex
 kits:
-  - source: docker.io/olegselajev241/sbx-chromium-display:2.2.5
+  - source: docker.io/olegselajev241/sbx-chromium-display:2.2.6
     args:
       automation: "off"
   - ../microsoft-signin-sbx-kit/microsoft-signin

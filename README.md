@@ -8,7 +8,7 @@ With Docker Sandboxes and Display support, start a shared browser from your term
 
 ```sh
 sbx run codex --name teams-personal --display \
-  --kit docker.io/olegselajev241/sbx-chromium-display:2.2.6 \
+  --kit docker.io/olegselajev241/sbx-chromium-display:2.2.7 \
   --kit-arg automation=agent \
   --kit docker.io/olegselajev241/sbx-microsoft-signin:0.1.0 \
   --kit docker.io/olegselajev241/sbx-teams:0.1.2

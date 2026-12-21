@@ -2,10 +2,10 @@
 schemaVersion: "3"
 kind: mixin
 displayName: Microsoft Teams
-description: Access Microsoft Teams and its web resources in sandbox Chromium.
+description: This sandbox is set up for Microsoft Teams in Chromium. For chats and channels, check the browser first if automation is enabled.
 sourceUrl: https://github.com/shelajev/teams-sbx-kit
 licenses: [Apache-2.0]
-version: "0.1.1"
+version: "0.1.2"
 requires:
   - chromium
   - microsoft-signin
@@ -21,3 +21,6 @@ capabilities:
           - teams.live.com:443
           - teams.public.onecdn.static.microsoft:443
           - tflteams.public.onecdn.static.microsoft:443
+  - type: com.docker.sandbox/agent-context@1
+    config:
+      contentFile: ./context.md
